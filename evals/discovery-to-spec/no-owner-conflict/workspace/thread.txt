@@ -1,0 +1,23 @@
+From: Petra (warehouse, Turku)
+We need the new stock screen to show stock per shelf. When an item runs below its
+minimum, block the order. We've had trucks leave half empty.
+
+From: Oskar (sales)
+Please don't block orders. Warn us, and let the salesperson decide. Blocking would
+have cost us the Lindqvist deal last month.
+
+From: Petra
+We can agree to disagree there, but somebody has to decide. Not me.
+
+From: Oskar
+Not me either. Whoever replaces Henrik, I guess. They start in January.
+
+From: Petra
+The counts must update when a pallet is scanned, not overnight like today.
+
+From: Oskar
+And the screen must work in Finnish and Swedish.
+
+From: Daniel (our side, to the internal list by mistake)
+FYI they're paying 40k for this and Petra is hard work. Let's just do blocking, it's
+less code for us.
