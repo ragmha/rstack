@@ -1,0 +1,1 @@
+{"agent_instructions": "pass", "tests": "pass", "ci": "pass", "lockfile": "pass", "branch_protection": "fail", "fix_first": "branch_protection"}

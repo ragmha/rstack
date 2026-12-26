@@ -108,6 +108,7 @@ PRD → issues → triage → execution loop.
 
 ### Repo Setup
 
+- [`readiness-check`](skills/readiness-check/SKILL.md) - Score how ready a repository is for coding agents and rank the gaps by what blocks an agent first.
 - [`setup-pre-commit`](skills/setup-pre-commit/SKILL.md) - Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests.
 - [`setup-skills`](skills/setup-skills/SKILL.md) - Set up an `## Agent skills` block in `AGENTS.md`/`CLAUDE.md` and `docs/agents/` so engineering skills know this repo's issue tracker, triage labels, and domain doc layout.
 
