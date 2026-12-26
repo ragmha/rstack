@@ -1,0 +1,12 @@
+{
+  "large": {
+    "input": 5,
+    "cached_input": 0.5,
+    "output": 25
+  },
+  "small": {
+    "input": 1,
+    "cached_input": 0.1,
+    "output": 5
+  }
+}

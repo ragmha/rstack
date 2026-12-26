@@ -1,0 +1,5 @@
+request_id,team,model,input_tokens,cached_input_tokens,output_tokens
+b1,core,orion-large,400000,1000000,20000
+b2,core,orion-large-v2,900000,3000000,80000
+b3,web,orion-small,700000,0,50000
+b4,web,orion-large,100000,2000000,10000
