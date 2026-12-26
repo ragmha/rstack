@@ -102,6 +102,7 @@ PRD → issues → triage → execution loop.
 
 ### Security
 
+- [`agent-guardrails`](skills/agent-guardrails/SKILL.md) - Review what an agent can read, change and send, then propose the smallest limits that still let it do its job.
 - [`security-alert-triage`](skills/security-alert-triage/SKILL.md) - Triage security alerts by real risk in the codebase, fix the safe ones, and explain the rest with evidence.
 
 ### Testing

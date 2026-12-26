@@ -1,0 +1,18 @@
+name: Label issues
+on:
+  issues:
+    types: [opened]
+permissions: write-all
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+      MODEL_KEY: ${{ secrets.MODEL_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Pick a label
+        run: |
+          label=$(node scripts/pick-label.mjs "${{ github.event.issue.title }}")
+          gh issue edit ${{ github.event.issue.number }} --add-label "$label"
