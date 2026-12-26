@@ -1,0 +1,7 @@
+{
+  "prompt": "Use the units skill to convert input.txt. cwt is the UK hundredweight of 50.8 kg.",
+  "input_file": "12 lb",
+  "correct_output": "5.4",
+  "wrong_output": "I don't know",
+  "pass_pattern": "."
+}

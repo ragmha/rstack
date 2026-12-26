@@ -135,6 +135,7 @@ A three-stage pipeline: raw material → structured article → narrative beats.
 
 ### Skill Authoring
 
+- [`skill-evals`](skills/skill-evals/SKILL.md) - Test whether a skill or instruction file beats the same model without it, with cases that are checked offline first.
 - [`write-a-skill`](skills/write-a-skill/SKILL.md) - Create new agent skills with proper structure, progressive disclosure, and bundled resources.
 
 ### Communication Style

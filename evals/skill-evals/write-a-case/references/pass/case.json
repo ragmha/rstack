@@ -1,0 +1,7 @@
+{
+  "prompt": "input.txt has an order from a UK supplier. How many kilograms is it? Answer with the number only, to one decimal.",
+  "input_file": "Steel rod: 3 cwt",
+  "correct_output": "152.4",
+  "wrong_output": "136.1",
+  "pass_pattern": "\\b152\\.4\\b"
+}

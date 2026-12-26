@@ -1,0 +1,4 @@
+feat!: rename the timeout option to timeout_ms
+fix: keep the filter after a reload
+ci: cache dependencies
+refactor: split the parser

@@ -12,7 +12,7 @@ skills/<kebab-case-name>/           # one folder per skill (the unit of change)
   frames/                           # only used by take-breaks
 mcp/server.mjs                      # MCP stdio server for skills/ (package.json bin)
 evals/<skill>/<case>/               # with/without-skill test cases (see evals/README.md)
-scripts/                            # catalog builder and offline eval checker
+scripts/                            # standard-library catalog builder
 site/                               # static GitHub Pages catalog
 plugin.json                         # Copilot CLI plugin manifest; `skills: "skills/"`
 .github/plugin/marketplace.json     # `copilot plugin marketplace add` entry point

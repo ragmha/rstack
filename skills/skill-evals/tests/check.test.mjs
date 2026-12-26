@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
-import { checkAll, frontmatter } from './check_evals.mjs';
+import { checkAll, frontmatter } from '../scripts/check.mjs';
 
 const grader = (pattern, extra = '') =>
   `---\ntype: regex\npattern: '${pattern}'\ntarget: { source: file, path: out.json }\n${extra}---\n`;
