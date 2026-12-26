@@ -3,7 +3,7 @@
 // references/pass and reject references/fail, so a wrong grader is found before a paid run.
 import { cpSync, existsSync, mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { basename, dirname, join, relative, resolve } from 'node:path';
+import { basename, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Reads the flat subset of YAML that the cases use: scalars and one-line { a: b } maps.
@@ -94,6 +94,7 @@ export function checkAll(root) {
   const lines = [];
   let cases = 0;
   const evals = join(root, 'evals');
+  if (!existsSync(evals)) return { cases, problems: [`${evals}: no such folder`] };
   const folders = (dir) => readdirSync(dir, { withFileTypes: true }).filter((entry) => entry.isDirectory());
   for (const { name: skill } of folders(evals)) {
     if (skill === 'results') continue;
@@ -116,7 +117,7 @@ export function checkAll(root) {
 }
 
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const root = resolve(process.argv[2] ?? join(dirname(fileURLToPath(import.meta.url)), '..'));
+  const root = resolve(process.argv[2] ?? '.');
   const { cases, problems } = checkAll(root);
   for (const problem of problems) console.log(problem);
   console.log(`${cases} eval cases, ${problems.length} problem(s)`);

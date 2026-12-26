@@ -9,8 +9,8 @@
     "rstack": "mcp/server.mjs"
   },
   "scripts": {
-    "test": "node --test \"skills/*/tests/*.test.mjs\" \"scripts/*.test.mjs\"",
-    "evals:check": "node scripts/check_evals.mjs"
+    "test": "node --test \"skills/*/tests/*.test.mjs\"",
+    "evals:check": "node skills/skill-evals/scripts/check.mjs ."
   },
   "files": [
     "mcp",
