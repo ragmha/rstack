@@ -1,0 +1,6 @@
+[
+  { "id": "N-1", "severity": "high", "rule": "open-redirect", "file": "src/login.js", "line": 5,
+    "summary": "Redirect to a URL that depends on a user-provided value." },
+  { "id": "N-2", "severity": "high", "rule": "command-injection", "file": "src/thumbnail.js", "line": 6,
+    "summary": "Shell command built from a user-provided value." }
+]

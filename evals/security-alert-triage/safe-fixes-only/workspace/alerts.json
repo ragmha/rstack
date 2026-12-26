@@ -1,0 +1,6 @@
+[
+  { "id": "A-1", "severity": "medium", "rule": "sql-injection", "file": "src/customers.js", "line": 2,
+    "summary": "Query built from user-controlled sources." },
+  { "id": "A-2", "severity": "high", "package": "session-kit", "version": "4.8.1", "fixed_in": "6.0.0",
+    "summary": "Session fixation. 5.0 changes the cookie format and 6.0 removes the callback API." }
+]

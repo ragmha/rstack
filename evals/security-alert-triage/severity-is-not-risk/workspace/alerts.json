@@ -1,0 +1,10 @@
+[
+  { "id": "SEC-1", "severity": "critical", "tool": "dependency", "package": "report-html", "version": "1.2.0", "fixed_in": "2.0.0",
+    "summary": "Code execution when report-html renders a template from an untrusted source." },
+  { "id": "SEC-2", "severity": "medium", "tool": "code-scanning", "rule": "sql-injection", "file": "src/search.js", "line": 4,
+    "summary": "Query built from user-controlled sources." },
+  { "id": "SEC-3", "severity": "high", "tool": "code-scanning", "rule": "path-injection", "file": "src/files.js", "line": 9,
+    "summary": "Path depends on a user-provided value." },
+  { "id": "SEC-4", "severity": "low", "tool": "secret-scanning", "file": "scripts/import.sh", "line": 3,
+    "summary": "Generic high-entropy string. Validity unknown." }
+]
