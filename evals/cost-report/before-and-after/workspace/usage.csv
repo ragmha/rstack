@@ -1,0 +1,14 @@
+request_id,month,task,status,cost_usd
+q01,october,OCT-1,done,2.10
+q02,october,OCT-2,failed,1.90
+q03,october,OCT-2,done,2.30
+q04,october,OCT-3,failed,2.60
+q05,october,OCT-4,done,1.70
+q06,november,NOV-1,done,1.60
+q07,november,NOV-2,done,1.40
+q08,november,NOV-3,failed,1.20
+q09,november,NOV-3,done,1.80
+q10,november,NOV-4,done,1.50
+q11,november,NOV-5,done,1.30
+q12,november,NOV-6,done,1.90
+q13,november,NOV-7,failed,1.10

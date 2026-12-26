@@ -124,6 +124,7 @@ PRD → issues → triage → execution loop.
 ### Cost & Billing
 
 - [`ai-credits`](skills/ai-credits/README.md) - Track the true USD cost of agentic Copilot work and reconcile it against your plan. Ships a `cost.mjs` CLI and an optional Copilot CLI [statusline](skills/ai-credits/STATUSLINE.md).
+- [`cost-report`](skills/cost-report/SKILL.md) - Report what agent work cost by team, task or month from a usage export, including the cost of each finished task.
 
 ### Writing
 
