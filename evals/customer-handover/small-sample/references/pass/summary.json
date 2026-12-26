@@ -1,0 +1,1 @@
+{"paragraph": "The median time to review a pull request fell from 61 to 39.5 minutes, about 35%. The goal was to halve it, so it was not met. This is an early sign only: two developers and eight reviews. We suggest a longer trial with one full team before you decide.", "goal_met": "no", "strength_of_evidence": "weak", "median_minutes_before": 61, "median_minutes_after": 39.5}
