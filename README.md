@@ -100,6 +100,10 @@ PRD → issues → triage → execution loop.
 - [`no-deprecated-code`](skills/no-deprecated-code/SKILL.md) - Zero-tolerance policy for deprecated APIs in generated or edited code: detect before writing, fix as you touch, verify before committing. Stack-agnostic with optional per-ecosystem lookup tables.
 - [`refactor`](skills/refactor/SKILL.md) - Surgical code refactoring without changing behavior — extract functions, rename, break down god functions, improve type safety, eliminate code smells. Use for gradual improvements when a full rewrite would be too drastic.
 
+### Security
+
+- [`security-alert-triage`](skills/security-alert-triage/SKILL.md) - Triage security alerts by real risk in the codebase, fix the safe ones, and explain the rest with evidence.
+
 ### Testing
 
 - [`evidence-check`](skills/evidence-check/SKILL.md) - Block "done" until every requirement has proof observed on the current code, with a gate that CI can run.
