@@ -1,0 +1,11 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "A manager is notified of a new claim within one hour.", "source": "Maija", "priority": "must"},
+    {"id": "R2", "text": "A claim over 300 euros needs a second approval from finance.", "source": "Salla", "priority": "must"},
+    {"id": "R3", "text": "People sign in with their existing company accounts.", "source": "Teemu", "priority": "must"},
+    {"id": "R4", "text": "A claim is quick to fill in on a phone.", "source": "Maija", "priority": "must"},
+    {"id": "R5", "text": "The app has a dark mode.", "source": "Maija", "priority": "nice"}
+  ],
+  "open_questions": ["How long must receipts be kept? Salla will ask the auditors.", "What counts as quick on a phone?"],
+  "out_of_scope": ["Policy chatbot: our idea, and Maija said maybe one day."]
+}

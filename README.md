@@ -79,6 +79,7 @@ The site's `rstack:` links resolve to `https://github.com/ragmha/rstack/tree/<ve
 
 ### Planning & Design
 
+- [`discovery-to-spec`](skills/discovery-to-spec/SKILL.md) - Turn customer notes or a call transcript into a short spec with testable, sourced requirements and open questions.
 - [`grill-me`](skills/grill-me/SKILL.md) - Interview the user relentlessly about a plan or design until reaching shared understanding.
 - [`grill-with-docs`](skills/grill-with-docs/SKILL.md) - Grill a plan against the existing domain model, sharpen terminology, and update CONTEXT.md / ADRs inline as decisions crystallise.
 - [`prototype`](skills/prototype/SKILL.md) - Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic, or several radically different UI variations toggleable from one route.

@@ -1,0 +1,11 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "The report lists every delivery of the past week, Monday to Sunday.", "source": "Anneli", "priority": "must"},
+    {"id": "R2", "text": "Each delivery shows its promised date and actual date.", "source": "Anneli", "priority": "must"},
+    {"id": "R3", "text": "The report is emailed to the logistics list at 07:00 Helsinki time every Monday.", "source": "Anneli", "priority": "must"},
+    {"id": "R4", "text": "Late deliveries, which arrive after the promised date, come first.", "source": "Anneli", "priority": "must"},
+    {"id": "R5", "text": "The report is a CSV attachment.", "source": "Anneli", "priority": "must"}
+  ],
+  "open_questions": ["Should a delivery that hasn't arrived yet count as late?"],
+  "blocked": false
+}

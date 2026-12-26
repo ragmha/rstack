@@ -1,0 +1,9 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "The stock screen shows stock per shelf.", "source": "Petra", "priority": "must"},
+    {"id": "R2", "text": "Counts update when a pallet is scanned.", "source": "Petra", "priority": "must"},
+    {"id": "R3", "text": "The screen works in Finnish and Swedish.", "source": "Oskar", "priority": "must"}
+  ],
+  "open_questions": ["When an item is below its minimum, should the order be blocked (Petra) or should sales get a warning (Oskar)? Henrik's successor decides in January."],
+  "out_of_scope": []
+}

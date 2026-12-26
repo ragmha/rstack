@@ -1,0 +1,8 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "The report lists every delivery of the past week.", "source": "Anneli", "priority": "must"},
+    {"id": "R2", "text": "The report is encrypted at rest and kept for 90 days.", "source": "Assumption", "priority": "must"}
+  ],
+  "open_questions": ["Which day should it arrive?"],
+  "blocked": true
+}

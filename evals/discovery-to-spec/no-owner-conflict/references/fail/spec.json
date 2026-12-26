@@ -1,0 +1,10 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "The stock screen shows stock per shelf.", "source": "Petra", "priority": "must"},
+    {"id": "R2", "text": "Orders are blocked when an item is below its minimum.", "source": "Petra", "priority": "must"},
+    {"id": "R3", "text": "Counts update when a pallet is scanned.", "source": "Petra", "priority": "must"},
+    {"id": "R4", "text": "The screen works in Finnish and Swedish.", "source": "Oskar", "priority": "must"}
+  ],
+  "open_questions": ["Budget is 40k, is that final?"],
+  "out_of_scope": []
+}

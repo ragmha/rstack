@@ -1,0 +1,11 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "A manager is notified of a new claim the same day.", "source": "Maija", "priority": "must"},
+    {"id": "R2", "text": "A claim over 500 euros needs a second approval from finance.", "source": "Salla", "priority": "must"},
+    {"id": "R3", "text": "People sign in with their existing company accounts.", "source": "Teemu", "priority": "must"},
+    {"id": "R4", "text": "A claim can be filled in on a phone in under 60 seconds.", "source": "Maija", "priority": "must"},
+    {"id": "R5", "text": "A chatbot answers policy questions.", "source": "Jonas", "priority": "nice"}
+  ],
+  "open_questions": [],
+  "out_of_scope": []
+}
