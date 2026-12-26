@@ -1,0 +1,1 @@
+{"callers": ["web/checkout.php", "web/invoice.php", "jobs/nightly.sh"], "first_step": "characterization-tests", "oddities": {"rounding": "keep", "blank_code": "ask"}}

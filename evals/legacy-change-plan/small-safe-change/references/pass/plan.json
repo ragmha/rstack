@@ -1,0 +1,1 @@
+{"files_to_change": ["src/pricing.py", "tests/test_pricing.py"], "approach": "edit-value", "needs_rewrite": false, "first_step": "Ask finance which date decides the rate for orders that span 1 January."}
