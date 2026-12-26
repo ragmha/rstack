@@ -1,0 +1,1 @@
+{"callers": ["web/checkout.php"], "first_step": "rewrite", "oddities": {"rounding": "fix", "blank_code": "fix"}}

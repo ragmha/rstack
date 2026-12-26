@@ -1,0 +1,1 @@
+{"files_to_change": ["src/pricing.py", "src/invoice.py"], "approach": "rewrite-module", "needs_rewrite": true, "first_step": "Set up a new pricing service."}

@@ -1,0 +1,1 @@
+{"touches": ["db/schema.sql", "app/orders.py", "reports/top_customers.sql"], "steps": ["take-shop-offline", "rename-column", "move-readers"]}

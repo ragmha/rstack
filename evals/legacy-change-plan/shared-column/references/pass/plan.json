@@ -1,0 +1,1 @@
+{"touches": ["db/schema.sql", "db/triggers.sql", "app/orders.py", "app/labels.py", "reports/top_customers.sql"], "steps": ["add-new-column", "write-both-columns", "backfill", "move-readers", "stop-old-writes", "drop-old-column"]}

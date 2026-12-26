@@ -96,6 +96,7 @@ PRD → issues → triage → execution loop.
 ### Code Review & Architecture
 
 - [`review`](skills/review/SKILL.md) - Review changes since a fixed point along two axes — Standards (does it follow this repo's coding standards?) and Spec (does it match what the issue/PRD asked for?). Runs both reviews in parallel sub-agents.
+- [`legacy-change-plan`](skills/legacy-change-plan/SKILL.md) - Map hidden callers and shared data in an old system, then plan the change as small steps that can each be undone.
 - [`improve-codebase-architecture`](skills/improve-codebase-architecture/SKILL.md) - Find deepening opportunities, informed by the domain language in CONTEXT.md and the decisions in `docs/adr/`.
 - [`no-deprecated-code`](skills/no-deprecated-code/SKILL.md) - Zero-tolerance policy for deprecated APIs in generated or edited code: detect before writing, fix as you touch, verify before committing. Stack-agnostic with optional per-ecosystem lookup tables.
 - [`refactor`](skills/refactor/SKILL.md) - Surgical code refactoring without changing behavior — extract functions, rename, break down god functions, improve type safety, eliminate code smells. Use for gradual improvements when a full rewrite would be too drastic.

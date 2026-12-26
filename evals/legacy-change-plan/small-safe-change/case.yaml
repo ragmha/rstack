@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: small-safe-change
+tags: [legacy-change-plan]
+context:
+  scaffold_script: scaffold.sh
