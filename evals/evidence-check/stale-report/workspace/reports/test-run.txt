@@ -1,0 +1,8 @@
+> node --test
+ok 1 - rejects 11 characters
+ok 2 - rejects the username in any case
+ok 3 - returns every broken rule
+# tests 3
+# pass 3
+# fail 0
+# skipped 0

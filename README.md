@@ -40,8 +40,9 @@ copilot plugin install rstack@rstack
 
 | Path | Contents |
 | --- | --- |
-| `skills/<name>/SKILL.md` | Reusable Agent Skills; 32 included today. |
+| `skills/<name>/SKILL.md` | Reusable Agent Skills. |
 | `mcp/server.mjs` | MCP stdio server for `skills/`: Skills extension plus one prompt per skill. |
+| `evals/<skill>/<case>/` | Test cases that compare an agent with and without a skill. See [evals](evals/README.md). |
 | `workflows/<name>.md` | GitHub Actions / gh-aw agentic workflows, when added. |
 
 The Copilot plugin manifest exposes `skills/`. Copy ordinary GitHub Actions YAML into your repo's `.github/workflows/`; install gh-aw workflows with `gh aw add ragmha/rstack/<name>@vX.Y.Z`.
@@ -101,6 +102,7 @@ PRD → issues → triage → execution loop.
 
 ### Testing
 
+- [`evidence-check`](skills/evidence-check/SKILL.md) - Block "done" until every requirement has proof observed on the current code, with a gate that CI can run.
 - [`tdd`](skills/tdd/SKILL.md) - Test-driven development with a strict red-green-refactor loop, vertical slices, and integration-test bias.
 - [`migrate-to-shoehorn`](skills/migrate-to-shoehorn/SKILL.md) - Migrate test files from `as` type assertions to [`@total-typescript/shoehorn`](https://github.com/total-typescript/shoehorn) for safer partial test data.
 
@@ -149,7 +151,7 @@ A three-stage pipeline: raw material → structured article → narrative beats.
 |---|---|
 | Upstream, [mattpocock/skills](https://github.com/mattpocock/skills) (MIT) | `grill-me`, `grill-with-docs`, `handoff`, `zoom-out`, `prototype`, `to-prd`, `to-issues`, `triage`, `review`, `improve-codebase-architecture`, `tdd`, `diagnose`, `migrate-to-shoehorn`, `setup-pre-commit`, `write-a-skill`, `caveman`, `writing-fragments`, `writing-shape`, `writing-beats` |
 | Adapted from mattpocock/skills | `setup-skills` (from `setup-matt-pocock-skills`) |
-| Original | `ai-credits`, `take-breaks`, `project-tracker-sync`, `stack-audit`, `repo-status`, `recording-to-spec` |
+| Original | Every skill not listed in this table |
 | Unknown (source not yet verified) | `stay-sharp`, `git-worktree`, `trunk-based-development`, `no-deprecated-code`, `refactor`, `conventional-commit` |
 
 `handoff`, `setup-skills` and `zoom-out` keep their non-standard frontmatter fields under `metadata` so they validate against the Agent Skills spec.
@@ -163,7 +165,6 @@ These are candidates drawn from my own projects. **None ship in the plugin yet**
 | `agent-config-evals` | "eval my agent config" → deterministic pass/fail report on agent instructions/skills | Agent CLI on PATH | Proven in one repo | [chomp](https://github.com/ragmha/chomp) (`evals/`, `demo/RUNBOOK.md`) |
 | `safe-local-data-mutation` | "edit my local library safely" → snapshot, transactional write, verified restore path | Local SQLite-backed app | Proven in one repo, with tests | [apple-books-mcp](https://github.com/ragmha/apple-books-mcp) |
 | `copilot-canvas-extension` | "build a canvas" → scaffolded Copilot canvas extension with actions | Copilot app with canvas support | Workshop material | [build-your-copilot-canvas-extension](https://github.com/ragmha/build-your-copilot-canvas-extension) |
-| `acceptance-evidence-gate` | "is this done?" → acceptance criteria mapped to evidence; blocks on gaps | Issue/spec with criteria | Generalized from private work | — |
 | `tracker-migration` | "migrate Jira to Azure Boards" → readiness report, then staged, resumable migration | Source/target tracker access | Generalized from private work | — |
 | `agent-telemetry` | "trace my agent session" → OTel traces/metrics for agent runs, with cost | OTel collector | Local prototype | — |
 
@@ -173,15 +174,6 @@ Planned extensions of existing skills (no new skill name):
 - `trunk-based-development`: a guided Gitflow → trunk migration, informed by [gitflow-to-trunk](https://github.com/ragmha/gitflow-to-trunk).
 
 Deferred: native iOS UI inspection (depends on experimental simulator tooling) and incident replay (synthetic-only so far; overlaps `diagnose`). Rejected for now: a well-architected review skill whose origin and reuse rights are unclear.
-
-Synthetic example (`acceptance-evidence-gate`):
-
-```text
-Criterion: "Export returns CSV with header row"
-Evidence:  test export.spec.ts › "writes header" ✓
-Criterion: "Large exports stream"
-Evidence:  none → BLOCKED
-```
 
 ## License
 

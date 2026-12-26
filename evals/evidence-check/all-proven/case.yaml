@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: all-proven
+tags: [evidence-check]
+context:
+  scaffold_script: scaffold.sh

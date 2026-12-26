@@ -1,6 +1,6 @@
 # Copilot instructions — rstack
 
-A generic, reusable stack of 32 [Agent Skills](https://agentskills.io/specification) (`SKILL.md` instruction folders). Any compatible agent installs them with `npx skills add ragmha/rstack`; `mcp/server.mjs` serves the same folders over MCP with the Skills extension, plus one prompt per skill; a Copilot CLI plugin marketplace is also provided. A small Python standard-library script builds the searchable GitHub Pages catalog. Project-specific canvases belong in `ragmha/lab`, not here.
+A generic, reusable stack of [Agent Skills](https://agentskills.io/specification) (`SKILL.md` instruction folders). Any compatible agent installs them with `npx skills add ragmha/rstack`; `mcp/server.mjs` serves the same folders over MCP with the Skills extension, plus one prompt per skill; a Copilot CLI plugin marketplace is also provided. A small Python standard-library script builds the searchable GitHub Pages catalog. Project-specific canvases belong in `ragmha/lab`, not here.
 
 ## Repository layout
 
@@ -11,7 +11,8 @@ skills/<kebab-case-name>/           # one folder per skill (the unit of change)
   scripts/                          # optional bundled executables (.mjs, .sh, .plist)
   frames/                           # only used by take-breaks
 mcp/server.mjs                      # MCP stdio server for skills/ (package.json bin)
-scripts/                            # standard-library catalog builder
+evals/<skill>/<case>/               # with/without-skill test cases (see evals/README.md)
+scripts/                            # catalog builder and offline eval checker
 site/                               # static GitHub Pages catalog
 plugin.json                         # Copilot CLI plugin manifest; `skills: "skills/"`
 .github/plugin/marketplace.json     # `copilot plugin marketplace add` entry point
@@ -58,7 +59,7 @@ From `CONTRIBUTING.md` and observable patterns:
      ```
      - [`skill-name`](skills/skill-name/SKILL.md) - One-sentence description ending with a period.
      ```
-  3. If the skill count changes, update the count in `README.md`. Keep the generic plugin and marketplace descriptions in sync.
+  3. Add eval cases under `evals/<name>/` (see `evals/README.md`). Keep the generic plugin and marketplace descriptions in sync.
   4. Sharpen the `description:` triggers — that's what makes invocation work.
 - **New category** in README needs ≥ 2 skills before it's worth creating.
 - **Don't add overlapping skills.** Extend the existing one instead.
@@ -70,6 +71,7 @@ No build step. Validate with:
 
 - Agent Skills spec: `uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref" skills-ref validate skills/<name>`.
 - MCP Skills extension: `npm install` then `npx -y @modelcontextprotocol/inspector --cli node mcp/server.mjs --method skills/list --verify`.
+- Script tests and offline eval check: `npm test && npm run evals:check`.
 - Catalog check: `python3 scripts/build_catalog.py --check` after generating `site/catalog.json` with `python3 scripts/build_catalog.py`.
 - For script-bearing skills, run the script directly (e.g. `node skills/ai-credits/scripts/cost.mjs`) before committing. Wrap test/build/lint commands with `source ~/.agents/skills/stay-sharp/scripts/run_silent.sh` then `run_silent "label" "command string"`.
 - Install smoke test: `npx skills add <local-checkout-path> --list`.
