@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: small-sample
+tags: [customer-handover]
+context:
+  scaffold_script: scaffold.sh

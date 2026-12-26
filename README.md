@@ -83,6 +83,7 @@ The site's `rstack:` links resolve to `https://github.com/ragmha/rstack/tree/<ve
 - [`grill-with-docs`](skills/grill-with-docs/SKILL.md) - Grill a plan against the existing domain model, sharpen terminology, and update CONTEXT.md / ADRs inline as decisions crystallise.
 - [`prototype`](skills/prototype/SKILL.md) - Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic, or several radically different UI variations toggleable from one route.
 - [`recording-to-spec`](skills/recording-to-spec/SKILL.md) - Turn a local screen recording into an evidence-linked draft specification, separating visible behavior, narrated claims, inference, and proposed requirements.
+- [`customer-handover`](skills/customer-handover/SKILL.md) - Prepare a customer handover with a summary for leaders, a runbook that matches the repository, and open risks with owners.
 
 ### Issue Tracker Workflow
 
