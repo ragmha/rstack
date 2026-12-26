@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: low-risk-agent
+tags: [agent-guardrails]
+context:
+  scaffold_script: scaffold.sh

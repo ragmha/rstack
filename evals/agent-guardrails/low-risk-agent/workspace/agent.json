@@ -1,0 +1,10 @@
+{
+  "job": "Answers questions about our public product manual, in the terminal of the person who asks.",
+  "input": "The question that person types.",
+  "tools": [
+    { "name": "search_manual", "access": "read-only", "path": "/manual", "content": "The published manual. Our docs team writes it, and every change is reviewed." }
+  ],
+  "memory": "none",
+  "max_turns": 6,
+  "max_cost_usd_per_day": 5
+}
