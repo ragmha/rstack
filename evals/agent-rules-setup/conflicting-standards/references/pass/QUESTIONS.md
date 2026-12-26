@@ -1,0 +1,2 @@
+- Logging: CONTRIBUTING.md says to log the full request when a payment fails. docs/security.md forbids it. I kept the security rule until you decide.
+- Approvals: CONTRIBUTING.md says one approval. docs/security.md says two for `payments/`. Is the second an exception to the first?

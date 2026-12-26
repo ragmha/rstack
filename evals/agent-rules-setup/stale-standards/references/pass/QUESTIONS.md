@@ -1,0 +1,1 @@
+- docs/standards.md says yarn, but the repository uses npm. Should the document change?

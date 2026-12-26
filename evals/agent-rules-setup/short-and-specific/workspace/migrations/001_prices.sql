@@ -1,0 +1,1 @@
+CREATE TABLE prices (sku TEXT PRIMARY KEY, thousandths INTEGER NOT NULL);
