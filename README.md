@@ -110,6 +110,7 @@ PRD → issues → triage → execution loop.
 
 - [`setup-pre-commit`](skills/setup-pre-commit/SKILL.md) - Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests.
 - [`setup-skills`](skills/setup-skills/SKILL.md) - Set up an `## Agent skills` block in `AGENTS.md`/`CLAUDE.md` and `docs/agents/` so engineering skills know this repo's issue tracker, triage labels, and domain doc layout.
+- [`agent-rules-setup`](skills/agent-rules-setup/SKILL.md) - Write or repair a repository's agent instructions from the team's own standards, with verified commands and conflicts surfaced.
 
 ### Git Workflow
 
