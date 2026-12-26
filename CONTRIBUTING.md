@@ -15,9 +15,11 @@ Write reusable agent workflows as Agent Skills, not harness-specific agent files
 - Follow the [Agent Skills specification](https://agentskills.io/specification). Use only its frontmatter fields; put anything else under `metadata:`.
 - The `description:` field is what the agent reads to decide when to invoke the skill — make it specific. Include trigger phrases ("Use when user says...") so model-side invocation works.
 - If a skill bundles scripts, place them in a `scripts/` subdirectory and reference them relative to the skill folder, never a harness-specific install path.
+- Add at least one eval case under `evals/<name>/`, following [evals/README.md](evals/README.md).
 - Validate before opening a PR:
   ```bash
   uvx --from "git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref" skills-ref validate skills/<name>
+  npm test && npm run evals:check
   npx -y @modelcontextprotocol/inspector --cli node mcp/server.mjs --method skills/list --verify
   ```
 - Update `README.md` to add the skill under the right category, using the format:

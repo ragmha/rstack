@@ -3,3 +3,4 @@ node_modules/
 /site/catalog.json
 __pycache__/
 *.py[cod]
+/evals/results/

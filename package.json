@@ -8,6 +8,10 @@
   "bin": {
     "rstack": "mcp/server.mjs"
   },
+  "scripts": {
+    "test": "node --test \"skills/*/tests/*.test.mjs\" \"scripts/*.test.mjs\"",
+    "evals:check": "node scripts/check_evals.mjs"
+  },
   "files": [
     "mcp",
     "skills"
